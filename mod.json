@@ -1,0 +1,20 @@
+{
+	"Name": "SimpTrad",
+	"Description": "",
+	"Version": "1.0.0",
+	"LoadPriority": 1,
+	"DownloadLink": "https://github.com/86Yin/SimpTrad",
+	"RequiredOnClient": false,
+	"Scripts": [
+		{
+			"Path": "sh_simp_trad.nut",
+			"RunOn": "CLIENT || SERVER",
+			"ClientCallback": {
+				"Before": "SimpTrad_Init"
+			},
+			"ServerCallback": {
+				"Before": "SimpTrad_Init"
+			}
+		}
+	]
+}
